@@ -1,0 +1,17 @@
+{
+  "name": "Academy Wars: The Game",
+  "short_name": "Academy Wars",
+  "description": "The Adventures of Chicken Wings and Drumsticks: two secret-agent dogs save New York from the Pudgy Cats Gang.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0f1433",
+  "theme_color": "#0f1433",
+  "categories": ["games", "kids", "entertainment"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

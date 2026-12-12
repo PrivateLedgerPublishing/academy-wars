@@ -5,7 +5,7 @@
 
 **Two secret-agent dogs. One snack-crazed cat gang. Free to play on phone, tablet and computer.**
 
-▶️ **Play now:** https://YOUR-GITHUB-NAME.github.io/academy-wars/
+▶️ **Play now:** https://(https://chickenwingsanddrumsticks.github.io/academy-wars/).github.io/academy-wars/
 
 To humans, Twix and Biscotti are just house pets. Under the doghouse is a secret base, and in New York City they're **Chicken Wings™** and **Drumsticks™**, agents of the K-9 Secret Service Academy™. In Season 2, Boss Cat™ has opened the Pudgy Paws Academy™ with free snacks for every puppy who signs the Golden Form. Somebody always pays for free.
 
